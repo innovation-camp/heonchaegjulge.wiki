@@ -1,9 +1,3 @@
-# Branch strategy
-- `main` : 릴리즈 가능한 브랜치
-  - `develop` : 개발 브랜치
-    - `feature/{기능 구현}`
-    - `fix/{버그 수정}`
-    - `refactor/{기능 개선}`
 
 # Rules
 ![Screen Shot 2022-08-01 at 3 53 34 PM](https://user-images.githubusercontent.com/60090391/182089742-6ba0f07b-985f-468d-9232-02ad2372d854.png)
@@ -13,3 +7,11 @@
 - 커밋 메세지는 최대한 자세하게 씁니다.
 - 관련된 코드만 올리도록 합니다.
 - PR은 최대한 자세히 씁니다.
+
+
+# Branch strategy
+- `main` : 릴리즈 가능한 브랜치
+  - `develop` : 개발 브랜치
+    - `feature/{기능 구현}`
+    - `fix/{버그 수정}`
+    - `refactor/{기능 개선}`
