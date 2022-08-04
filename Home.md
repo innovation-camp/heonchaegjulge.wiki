@@ -18,11 +18,11 @@
 |              Back-end                 |             Front-end                    |        Front-end                             |             Back-end             | Front-end                         |
 
 ## ⚙️ Tech Stack 🛠
-<img style="margin:5px; border: 2px solid white; border-radius: 20px" src="https://img.shields.io/badge/Python-blue?style=flat-square&logo=python&logoColor=white"/>
-<img style="margin:5px; border: 2px solid white; border-radius: 20px" src="https://img.shields.io/badge/Flask-gray?style=flat-square&logo=flask&logoColor=white"/>
-<img style="margin:5px; border: 2px solid white; border-radius: 20px" src="https://img.shields.io/badge/MongoDB-darkgreen?style=flat-square&logo=mongodb&logoColor=white"/>
-<img style="margin:5px; border: 2px solid white; border-radius: 20px" src="https://img.shields.io/badge/Jinja2-red?style=flat-square&logo=jinja&logoColor=white"/>
-<img style="margin:5px; border: 2px solid white; border-radius: 20px" src="https://img.shields.io/badge/AWS-232f3e?style=flat-square&logo=amazon&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Flask-gray?style=for-the-badge&logo=flask&logoColor=white">
+<img src="https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb&logoColor=white">
+<img src="https://img.shields.io/badge/Jinja2-red?style=for-the-badge&logo=jinja&logoColor=white">
+<img src="https://img.shields.io/badge/AWS-232f3e?style=for-the-badge&logo=amazon&logoColor=white">
 
 </div>
 
